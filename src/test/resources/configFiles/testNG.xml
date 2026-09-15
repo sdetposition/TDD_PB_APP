@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="demoQA" parallel="tests" thread-count="2">
+
+	<test name="ff">
+		<parameter name="browser" value="firefox" />
+		<classes>
+			<class name="com.demoqa.tests.TextBoxTest" />
+		</classes>
+	</test>
+
+	<test name="chrome">
+		<parameter name="browser" value="chrome" />
+		<classes>
+			<class name="com.demoqa.tests.RadioButtonTest" />
+		</classes>
+	</test>
+</suite>

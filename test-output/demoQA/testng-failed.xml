@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [demoQA]">
+  <test thread-count="2" parallel="tests" name="chrome(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.demoqa.tests.TextBoxTest">
+        <methods>
+          <include name="verifySubmittedData"/>
+          <include name="verifySubmitBtnField"/>
+          <include name="initDriver"/>
+          <include name="verifyFullNameField"/>
+          <include name="verifyEmailField"/>
+          <include name="verifyPermanentAddressField"/>
+          <include name="TextBoxTextSetUp"/>
+          <include name="closeBrowser"/>
+          <include name="verifyCurrentAddressField"/>
+        </methods>
+      </class> <!-- com.demoqa.tests.TextBoxTest -->
+    </classes>
+  </test> <!-- chrome(failed) -->
+  <test thread-count="2" parallel="tests" name="ff(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.demoqa.tests.RadioButtonTest">
+        <methods>
+          <include name="radioBtnTextInit"/>
+          <include name="selectYesRadioBtn"/>
+          <include name="initDriver"/>
+          <include name="verifyNoRadioBtn"/>
+          <include name="selectImpressiveRadioBtn"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- com.demoqa.tests.RadioButtonTest -->
+    </classes>
+  </test> <!-- ff(failed) -->
+</suite> <!-- Failed suite [demoQA] -->

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-09-15T19:18:45 IST" name="demoQA" finished-at="2026-09-15T19:19:14 IST" duration-ms="28438">
+    <groups>
+    </groups>
+    <test started-at="2026-09-15T19:18:45 IST" name="chrome" finished-at="2026-09-15T19:18:51 IST" duration-ms="6234">
+      <class name="com.demoqa.tests.RadioButtonTest">
+        <test-method is-config="true" signature="initDriver(java.lang.String)[pri:0, instance:com.demoqa.tests.RadioButtonTest@7674f035]" started-at="2026-09-15T19:18:45 IST" name="initDriver" finished-at="2026-09-15T19:18:50 IST" duration-ms="4396" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="radioBtnTextInit()[pri:0, instance:com.demoqa.tests.RadioButtonTest@7674f035]" started-at="2026-09-15T19:18:50 IST" name="radioBtnTextInit" finished-at="2026-09-15T19:18:51 IST" duration-ms="1476" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- radioBtnTextInit -->
+        <test-method signature="selectYesRadioBtn()[pri:1, instance:com.demoqa.tests.RadioButtonTest@7674f035]" started-at="2026-09-15T19:18:51 IST" name="selectYesRadioBtn" finished-at="2026-09-15T19:18:51 IST" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectYesRadioBtn -->
+        <test-method signature="selectImpressiveRadioBtn()[pri:2, instance:com.demoqa.tests.RadioButtonTest@7674f035]" started-at="2026-09-15T19:18:51 IST" name="selectImpressiveRadioBtn" finished-at="2026-09-15T19:18:51 IST" duration-ms="72" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectImpressiveRadioBtn -->
+        <test-method signature="verifyNoRadioBtn()[pri:3, instance:com.demoqa.tests.RadioButtonTest@7674f035]" started-at="2026-09-15T19:18:51 IST" name="verifyNoRadioBtn" finished-at="2026-09-15T19:18:51 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNoRadioBtn -->
+        <test-method signature="closeBrowser()[pri:4, instance:com.demoqa.tests.RadioButtonTest@7674f035]" started-at="2026-09-15T19:18:51 IST" name="closeBrowser" finished-at="2026-09-15T19:18:51 IST" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.demoqa.tests.RadioButtonTest -->
+    </test> <!-- chrome -->
+    <test started-at="2026-09-15T19:18:45 IST" name="ff" finished-at="2026-09-15T19:19:14 IST" duration-ms="28438">
+      <class name="com.demoqa.tests.TextBoxTest">
+        <test-method is-config="true" signature="initDriver(java.lang.String)[pri:0, instance:com.demoqa.tests.TextBoxTest@5e600dd5]" started-at="2026-09-15T19:18:45 IST" name="initDriver" finished-at="2026-09-15T19:19:10 IST" duration-ms="24308" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="TextBoxTextSetUp()[pri:0, instance:com.demoqa.tests.TextBoxTest@5e600dd5]" started-at="2026-09-15T19:19:10 IST" name="TextBoxTextSetUp" finished-at="2026-09-15T19:19:12 IST" duration-ms="2645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TextBoxTextSetUp -->
+        <test-method signature="verifyFullNameField()[pri:1, instance:com.demoqa.tests.TextBoxTest@5e600dd5]" started-at="2026-09-15T19:19:12 IST" name="verifyFullNameField" finished-at="2026-09-15T19:19:12 IST" duration-ms="68" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFullNameField -->
+        <test-method signature="verifyEmailField()[pri:2, instance:com.demoqa.tests.TextBoxTest@5e600dd5]" started-at="2026-09-15T19:19:12 IST" name="verifyEmailField" finished-at="2026-09-15T19:19:12 IST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmailField -->
+        <test-method signature="verifyCurrentAddressField()[pri:3, instance:com.demoqa.tests.TextBoxTest@5e600dd5]" started-at="2026-09-15T19:19:12 IST" name="verifyCurrentAddressField" finished-at="2026-09-15T19:19:12 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCurrentAddressField -->
+        <test-method signature="verifyPermanentAddressField()[pri:4, instance:com.demoqa.tests.TextBoxTest@5e600dd5]" started-at="2026-09-15T19:19:12 IST" name="verifyPermanentAddressField" finished-at="2026-09-15T19:19:12 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPermanentAddressField -->
+        <test-method signature="verifySubmitBtnField()[pri:5, instance:com.demoqa.tests.TextBoxTest@5e600dd5]" started-at="2026-09-15T19:19:12 IST" name="verifySubmitBtnField" finished-at="2026-09-15T19:19:12 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySubmitBtnField -->
+        <test-method signature="verifySubmittedData()[pri:6, instance:com.demoqa.tests.TextBoxTest@5e600dd5]" started-at="2026-09-15T19:19:12 IST" name="verifySubmittedData" finished-at="2026-09-15T19:19:13 IST" duration-ms="463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySubmittedData -->
+        <test-method signature="closeBrowser()[pri:7, instance:com.demoqa.tests.TextBoxTest@5e600dd5]" started-at="2026-09-15T19:19:13 IST" name="closeBrowser" finished-at="2026-09-15T19:19:14 IST" duration-ms="826" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.demoqa.tests.TextBoxTest -->
+    </test> <!-- ff -->
+  </suite> <!-- demoQA -->
+</testng-results>
