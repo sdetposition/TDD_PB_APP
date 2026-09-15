@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>BDD_PB_APP</name>
+=======
+	<name>TDD_PB_APP</name>
+>>>>>>> origin
 	<comment></comment>
 	<projects>
 	</projects>
